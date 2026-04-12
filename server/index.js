@@ -3,7 +3,7 @@ const express    = require('express');
 const crypto     = require('crypto');
 const fs         = require('fs');
 const path       = require('path');
-const { MongoClient, ObjectId } = require('mongodb');
+const { MongoClient } = require('mongodb');
 
 const app = express();
 const PORT           = process.env.PORT           || 3000;
@@ -271,12 +271,14 @@ app.get('/api/admin/orders', auth, async (_,res) => {
 app.put('/api/admin/orders/:id', auth, async (req,res) => {
   const db_=await getDb();
   const {_id,...update}=req.body;
-  await db_.collection('orders').updateOne({_id:new ObjectId(req.params.id)},{$set:update});
+  const id=parseInt(req.params.id)||req.params.id;
+  await db_.collection('orders').updateOne({id},{$set:update});
   res.json({success:true});
 });
 app.delete('/api/admin/orders/:id', auth, async (req,res) => {
   const db_=await getDb();
-  await db_.collection('orders').deleteOne({_id:new ObjectId(req.params.id)});
+  const id=parseInt(req.params.id)||req.params.id;
+  await db_.collection('orders').deleteOne({id});
   res.json({success:true});
 });
 
