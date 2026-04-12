@@ -1,0 +1,14 @@
+{
+  "name": "AUTOFAZE",
+  "tagline": "Elevate Every Drive. Scent the Journey.",
+  "email": "ibrahimshiraz11@gmail.com",
+  "phone": "3132301062",
+  "address": "Karachi, Pakistan",
+  "discountCodes": [],
+  "navItems": [
+    { "label": "Home",    "target": "home",    "visible": true },
+    { "label": "Shop",    "target": "shop",    "visible": true },
+    { "label": "About",   "target": "about",   "visible": true },
+    { "label": "Contact", "target": "contact", "visible": true }
+  ]
+}

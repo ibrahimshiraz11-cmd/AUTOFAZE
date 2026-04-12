@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "name": "Black Odor — Charm Colour",
+    "category": "Air Freshener",
+    "shortDesc": "Mystical Black Forest scent with deep woody notes",
+    "desc": "Immerse your cabin in the enchanting mystery of the Black Forest. A deep, complex fragrance built on dark woods, cool earth, and whispers of purple florals.",
+    "price": 1400,
+    "badge": "Premium",
+    "features": ["100g long-lasting formula", "Elegant hexagonal gel design", "Deep Black Forest woody accord", "60+ day fragrance life", "Premium aromatic compounds"],
+    "img": "/assets/black-forest.jpeg",
+    "stock": null,
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Black Odor — Charm Colour (Cologne)",
+    "category": "Air Freshener",
+    "shortDesc": "Crisp cologne freshness with cool citrus and clean musk",
+    "desc": "Fresh, clean, and confidently modern. Opens with a crisp burst of citrus and cool aquatic notes, then settles into smooth woods and clean musk.",
+    "price": 1400,
+    "badge": "Fresh",
+    "features": ["100g long-lasting formula", "Elegant hexagonal gel design", "Crisp citrus + aquatic cologne profile", "Clean musk finish", "60+ day fragrance life"],
+    "img": "/assets/cologne.jpeg",
+    "stock": null,
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "name": "Black Odor — Charm Colour (Happy Hour)",
+    "category": "Air Freshener",
+    "shortDesc": "Sparkling fruity-citrus vibes with a warm amber finish",
+    "desc": "Turn every drive into a celebration. Happy Hour blends sparkling citrus and juicy fruit notes with a smooth, warm amber base.",
+    "price": 1400,
+    "badge": "New",
+    "features": ["100g long-lasting formula", "Elegant hexagonal gel design", "Sparkling fruity-citrus blend", "Warm amber base", "60+ day fragrance life"],
+    "img": "/assets/happy-hour.jpeg",
+    "stock": null,
+    "status": "active"
+  }
+]
